@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing | Brightdesk</title>
+  <meta name="description" content="Choose a Starter, Pro or Team plan. Switch between monthly and yearly billing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pricing">
+    <header class="intro">
+      <h1>Simple pricing for every team</h1>
+      <p>Pick a plan for Brightdesk, a made-up project tool. Switch to yearly billing and pay less every month.</p>
+
+      <div class="switch-row">
+        <span id="label-monthly" class="switch-label is-active">Monthly</span>
+        <button id="billing-toggle" class="switch" type="button" role="switch" aria-checked="false" aria-label="Bill yearly">
+          <span class="knob"></span>
+        </button>
+        <span id="label-yearly" class="switch-label">Yearly</span>
+      </div>
+    </header>
+
+    <section class="plans" aria-label="Plans">
+      <!-- Prices live in data attributes (per month, in rupees). script.js reads them, so no number is repeated. -->
+      <article class="plan" data-monthly="299" data-yearly="239">
+        <h2>Starter</h2>
+        <p class="plan-desc">For one person organising their own work.</p>
+        <p class="price"><span class="currency">&#8377;</span><span class="amount">299</span><span class="per">/month</span></p>
+        <p class="billing-note">Billed monthly</p>
+        <p class="save"></p>
+        <ul class="features">
+          <li>3 active projects</li>
+          <li>Task lists and due dates</li>
+          <li>1 GB file storage</li>
+          <li>Email support</li>
+        </ul>
+        <a class="cta" href="#">Choose Starter</a>
+      </article>
+
+      <article class="plan featured" data-monthly="799" data-yearly="599">
+        <span class="ribbon">Popular</span>
+        <h2>Pro</h2>
+        <p class="plan-desc">For freelancers and small groups who need more room.</p>
+        <p class="price"><span class="currency">&#8377;</span><span class="amount">799</span><span class="per">/month</span></p>
+        <p class="billing-note">Billed monthly</p>
+        <p class="save"></p>
+        <ul class="features">
+          <li>Unlimited projects</li>
+          <li>Boards, calendar and reports</li>
+          <li>50 GB file storage</li>
+          <li>Up to 10 teammates</li>
+          <li>Priority email support</li>
+        </ul>
+        <a class="cta" href="#">Choose Pro</a>
+      </article>
+
+      <article class="plan" data-monthly="1499" data-yearly="1099">
+        <span class="ribbon alt">Best Value</span>
+        <h2>Team</h2>
+        <p class="plan-desc">For growing teams that need control and history.</p>
+        <p class="price"><span class="currency">&#8377;</span><span class="amount">1499</span><span class="per">/month</span></p>
+        <p class="billing-note">Billed monthly</p>
+        <p class="save"></p>
+        <ul class="features">
+          <li>Everything in Pro</li>
+          <li>Unlimited teammates</li>
+          <li>500 GB file storage</li>
+          <li>Roles and permissions</li>
+          <li>Activity history</li>
+        </ul>
+        <a class="cta" href="#">Choose Team</a>
+      </article>
+    </section>
+
+    <p class="footnote">Example prices for a practice project. Not a real product.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
